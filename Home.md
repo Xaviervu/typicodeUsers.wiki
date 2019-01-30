@@ -5,7 +5,7 @@ showing user from  [typicode.com](http://jsonplaceholder.typicode.com/) albums a
 
 [users](http://jsonplaceholder.typicode.com./users)
 
-[albums](http://jsonplaceholder.typicode.com./users http://jsonplaceholder.typicode.com./albums) 
+[albums](http://jsonplaceholder.typicode.com./albums) 
 
 [photos](http://jsonplaceholder.typicode.com./photos)
 
