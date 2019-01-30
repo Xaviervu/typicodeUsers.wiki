@@ -1,7 +1,7 @@
 typicodeUsers
-showing user from https://jsonplaceholder.typicode.com./ albums and photos without using external libraries The task was to show 3 activities without using external libraries: Users, Albums and photos using data from
+showing user from  [typicode.com](http://jsonplaceholder.typicode.com/) albums and photos without using external libraries The task was to show 3 activities without using external libraries: Users, Albums and photos using data from
 
- [typicode.com](http://jsonplaceholder.typicode.com/)
+
 
 [users](http://jsonplaceholder.typicode.com./users)
 
