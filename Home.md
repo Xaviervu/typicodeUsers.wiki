@@ -9,13 +9,13 @@ showing user from  [typicode.com](http://jsonplaceholder.typicode.com/) albums a
 
 [photos](http://jsonplaceholder.typicode.com./photos)
 
-![https://github.com/Xaviervu/typicodeUsers/blob/master/screenshots/1.jpg?raw=true](users)
+![https://raw.githubusercontent.com/Xaviervu/typicodeUsers/master/screenshots/1.jpg](users)
 
-![https://github.com/Xaviervu/typicodeUsers/blob/master/screenshots/2.jpg?raw=true](albums)
+![https://raw.githubusercontent.com/Xaviervu/typicodeUsers/master/screenshots/2.jpg](albums)
 
-![https://github.com/Xaviervu/typicodeUsers/blob/master/screenshots/3.jpg?raw=true](downloading images)
+![https://raw.githubusercontent.com/Xaviervu/typicodeUsers/master/screenshots/3.jpg](downloading images)
 
-![https://github.com/Xaviervu/typicodeUsers/blob/master/screenshots/4.jpg?raw=true](images)
+![https://raw.githubusercontent.com/Xaviervu/typicodeUsers/master/screenshots/4.jpg](images)
 
 The images should be cashed to memory, a progress barr should be displayed while the picture is being downloaded
 
